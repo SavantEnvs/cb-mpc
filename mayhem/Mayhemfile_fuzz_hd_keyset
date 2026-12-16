@@ -1,0 +1,9 @@
+project: savantenvs/cb-mpc
+target: fuzz-hd-keyset
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-hd-keyset/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_hd_keyset
+    libfuzzer: true
+    timeout: 10

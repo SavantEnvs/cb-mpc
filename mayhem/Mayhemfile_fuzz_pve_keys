@@ -1,0 +1,9 @@
+project: savantenvs/cb-mpc
+target: fuzz-pve-keys
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-pve-keys/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_pve_keys
+    libfuzzer: true
+    timeout: 10

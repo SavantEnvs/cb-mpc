@@ -1,0 +1,9 @@
+project: savantenvs/cb-mpc
+target: fuzz-key-blob-mp
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-key-blob-mp/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_key_blob_mp
+    libfuzzer: true
+    timeout: 10
